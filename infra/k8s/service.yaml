@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: goofy-hamilton-3a1cdae853-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: goofy-hamilton-3a1cdae853
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
